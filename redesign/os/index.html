@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Madhav OS</title>
+<meta name="description" content="Madhav Kumar's desktop. Engineer working across generative AI, security, and autonomous systems." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot-inner">
+    <div class="boot-mark">MADHAV<span>OS</span></div>
+    <div class="boot-bar"><i></i></div>
+    <p>mounting profile…</p>
+  </div>
+</div>
+
+<div class="desktop" id="desktop">
+  <div class="menubar">
+    <div class="mb-left">
+      <span class="mb-logo" aria-hidden="true"></span>
+      <strong>Madhav OS</strong>
+      <span class="mb-menu">File</span>
+      <span class="mb-menu">View</span>
+      <span class="mb-menu">Go</span>
+    </div>
+    <div class="mb-right">
+      <span class="mb-window-title" id="mb-title">About Me</span>
+      <span class="mb-status"><i aria-hidden="true"></i>Open to work</span>
+      <span class="mb-date" id="mb-date"></span>
+      <span class="mb-clock" id="mb-clock">--:--</span>
+    </div>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="icons" aria-label="Desktop icons">
+      <button class="dicon" data-open="win-about" aria-label="Open About Me">
+        <span class="glyph g-about" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.8-3.6 3.4-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>
+        </span>
+        <span class="dlabel">About Me</span>
+      </button>
+      <button class="dicon" data-open="win-writing" aria-label="Open Writing">
+        <span class="glyph g-writing" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3.5h8l4 4V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z"/><path d="M14 3.5V8h4M8.5 12h7M8.5 15.5h7"/></svg>
+        </span>
+        <span class="dlabel">Writing</span>
+      </button>
+      <button class="dicon" data-open="win-focus" aria-label="Open Focus">
+        <span class="glyph g-focus" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="6.4" height="6.4" rx="1.4"/><rect x="13.6" y="4" width="6.4" height="6.4" rx="1.4"/><rect x="4" y="13.6" width="6.4" height="6.4" rx="1.4"/><rect x="13.6" y="13.6" width="6.4" height="6.4" rx="1.4"/></svg>
+        </span>
+        <span class="dlabel">Focus</span>
+      </button>
+      <button class="dicon" data-open="win-contact" aria-label="Open Contact">
+        <span class="glyph g-contact" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>
+        </span>
+        <span class="dlabel">Contact</span>
+      </button>
+      <button class="dicon" data-open="win-cv" aria-label="Open Résumé">
+        <span class="glyph g-cv" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 4v10m0 0 4-4m-4 4-4-4"/><path d="M5 17v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2"/></svg>
+        </span>
+        <span class="dlabel">Résumé</span>
+      </button>
+    </div>
+
+    <p class="hint" aria-hidden="true">click an icon to open · drag windows by their top bar</p>
+
+    <!-- ABOUT -->
+    <section class="window open" id="win-about" role="dialog" aria-labelledby="about-title" tabindex="-1" style="--x:7%; --y:7%; --w:470px;">
+      <div class="titlebar" data-drag>
+        <div class="lights">
+          <button class="light red" data-close aria-label="Close About"><span aria-hidden="true"></span></button>
+          <button class="light yellow" data-min aria-label="Minimize About"><span aria-hidden="true"></span></button>
+          <button class="light green" data-zoom aria-label="Maximize About"><span aria-hidden="true"></span></button>
+        </div>
+        <span class="wtitle" id="about-title">About Me</span>
+        <span class="wtag">read-only</span>
+      </div>
+      <div class="wbody">
+        <div class="profile-row">
+          <img src="https://lh3.googleusercontent.com/a/ACg8ocJrEYidloeePhUW4B3jwukvpRtZLDToSeim7ENam62iXfq73LA=s324-c-no" alt="Madhav Kumar" />
+          <div>
+            <h1>Madhav Kumar</h1>
+            <p class="role">Engineer · Researcher · Music Maker</p>
+            <p class="loc">New Delhi, India</p>
+          </div>
+        </div>
+        <p class="bio-lead">I build systems that think, and systems that hold the line.</p>
+        <p class="bio">Engineering Physics at IIT Delhi, with a minor in computer science. I was taught to model the thing before building it, and to distrust a result I cannot reproduce. My work sits where generative AI, cybersecurity, network architecture, and autonomous systems meet.</p>
+        <p class="bio">I write about technology and its futures at <a href="https://madhav-mknc.github.io/road-to-zenith" target="_blank" rel="noopener">Road to Zenith</a>. I also make music, mostly at 2am.</p>
+        <div class="chips">
+          <span>Generative AI</span><span>Cybersecurity</span><span>Networks</span><span>Autonomy</span>
+        </div>
+        <div class="win-actions">
+          <button class="wbtn" data-open="win-writing">Read the writing →</button>
+          <a class="wbtn ghost" href="mailto:madhav.mknc@gmail.com">Say hello</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WRITING -->
+    <section class="window" id="win-writing" role="dialog" aria-labelledby="writing-title" tabindex="-1" style="--x:44%; --y:11%; --w:500px;">
+      <div class="titlebar" data-drag>
+        <div class="lights">
+          <button class="light red" data-close aria-label="Close Writing"><span aria-hidden="true"></span></button>
+          <button class="light yellow" data-min aria-label="Minimize Writing"><span aria-hidden="true"></span></button>
+          <button class="light green" data-zoom aria-label="Maximize Writing"><span aria-hidden="true"></span></button>
+        </div>
+        <span class="wtitle" id="writing-title">Writing</span>
+        <span class="wtag">3 files</span>
+      </div>
+      <div class="wbody">
+        <div class="wbody-head">
+          <h2>Notes from the edge.</h2>
+          <a class="wlink" href="https://madhav-mknc.github.io/road-to-zenith" target="_blank" rel="noopener">Archive ↗</a>
+        </div>
+        <ul class="file-list">
+          <li>
+            <a href="../../blogs/1/blog.html">
+              <span class="f-icon" aria-hidden="true">MD</span>
+              <span class="f-body">
+                <span class="f-date">17 Feb 2024</span>
+                <span class="f-title">Are We Heading Towards a Dystopian or Utopian Future?</span>
+                <span class="f-desc">Two futures, one technology. On automation, privacy, and the uncertainty in between.</span>
+              </span>
+              <span class="f-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="../../blogs/2/blog.html">
+              <span class="f-icon" aria-hidden="true">MD</span>
+              <span class="f-body">
+                <span class="f-date">26 May 2024</span>
+                <span class="f-title">The Future Redefined: Imagine a World Beyond Jobs</span>
+                <span class="f-desc">What happens to work when the machines do the work? A case for a new beginning.</span>
+              </span>
+              <span class="f-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="../../blogs/3/blog.html">
+              <span class="f-icon" aria-hidden="true">MD</span>
+              <span class="f-body">
+                <span class="f-date">21 Jan 2025</span>
+                <span class="f-title">If I had a second brain</span>
+                <span class="f-desc">Ingesting everything into ETHER: turning saved noise into integrated knowledge.</span>
+              </span>
+              <span class="f-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FOCUS -->
+    <section class="window" id="win-focus" role="dialog" aria-labelledby="focus-title" tabindex="-1" style="--x:53%; --y:22%; --w:430px;">
+      <div class="titlebar" data-drag>
+        <div class="lights">
+          <button class="light red" data-close aria-label="Close Focus"><span aria-hidden="true"></span></button>
+          <button class="light yellow" data-min aria-label="Minimize Focus"><span aria-hidden="true"></span></button>
+          <button class="light green" data-zoom aria-label="Maximize Focus"><span aria-hidden="true"></span></button>
+        </div>
+        <span class="wtitle" id="focus-title">Focus</span>
+        <span class="wtag">4 items</span>
+      </div>
+      <div class="wbody">
+        <h2>Four areas, one direction.</h2>
+        <ul class="focus-list">
+          <li><span class="fl-num">01</span><div><h3>Generative AI</h3><p>Models, agents, and the plumbing that makes them useful.</p></div></li>
+          <li><span class="fl-num">02</span><div><h3>Cybersecurity</h3><p>Finding the failure before someone else does. Designing so it fails safely.</p></div></li>
+          <li><span class="fl-num">03</span><div><h3>Network Architecture</h3><p>Decentralized, resilient infrastructure and the trust boundaries inside it.</p></div></li>
+          <li><span class="fl-num">04</span><div><h3>Autonomous Systems</h3><p>Perception, control, and the safety envelopes around machines that decide.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="window" id="win-contact" role="dialog" aria-labelledby="contact-title" tabindex="-1" style="--x:14%; --y:33%; --w:490px;">
+      <div class="titlebar" data-drag>
+        <div class="lights">
+          <button class="light red" data-close aria-label="Close Contact"><span aria-hidden="true"></span></button>
+          <button class="light yellow" data-min aria-label="Minimize Contact"><span aria-hidden="true"></span></button>
+          <button class="light green" data-zoom aria-label="Maximize Contact"><span aria-hidden="true"></span></button>
+        </div>
+        <span class="wtitle" id="contact-title">Contact</span>
+        <span class="wtag">open channels</span>
+      </div>
+      <div class="wbody">
+        <h2>Say hello.</h2>
+        <p class="wcopy">Open to research and engineering work. Email is fastest. The rest are monitored, eventually.</p>
+        <a class="mail-card" href="mailto:madhav.mknc@gmail.com">
+          <span>email</span>
+          <strong>madhav.mknc@gmail.com</strong>
+          <i aria-hidden="true">↗</i>
+        </a>
+        <div class="link-grid">
+          <a href="https://github.com/madhav-mknc" target="_blank" rel="noopener">GitHub <i aria-hidden="true">↗</i></a>
+          <a href="https://linkedin.com/in/madhav-iitd" target="_blank" rel="noopener">LinkedIn <i aria-hidden="true">↗</i></a>
+          <a href="https://twitter.com/5mknc5" target="_blank" rel="noopener">X <i aria-hidden="true">↗</i></a>
+          <a href="https://madhav-mknc.medium.com" target="_blank" rel="noopener">Medium <i aria-hidden="true">↗</i></a>
+          <a href="https://codeforces.com/profile/a9_10" target="_blank" rel="noopener">Codeforces <i aria-hidden="true">↗</i></a>
+          <a href="https://www.hackerrank.com/gammusicrew" target="_blank" rel="noopener">HackerRank <i aria-hidden="true">↗</i></a>
+          <a href="https://tryhackme.com/p/Aniton" target="_blank" rel="noopener">TryHackMe <i aria-hidden="true">↗</i></a>
+          <a href="https://madhav-mknc.github.io/road-to-zenith" target="_blank" rel="noopener">Road to Zenith <i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section class="window" id="win-cv" role="dialog" aria-labelledby="cv-title" tabindex="-1" style="--x:40%; --y:36%; --w:420px;">
+      <div class="titlebar" data-drag>
+        <div class="lights">
+          <button class="light red" data-close aria-label="Close Résumé"><span aria-hidden="true"></span></button>
+          <button class="light yellow" data-min aria-label="Minimize Résumé"><span aria-hidden="true"></span></button>
+          <button class="light green" data-zoom aria-label="Maximize Résumé"><span aria-hidden="true"></span></button>
+        </div>
+        <span class="wtitle" id="cv-title">Résumé.pdf</span>
+        <span class="wtag">2 files</span>
+      </div>
+      <div class="wbody">
+        <h2>On paper.</h2>
+        <p class="wcopy">Two versions, both ATS-friendly.</p>
+        <div class="cv-cards">
+          <a href="../../assets/madhav%201page%2083ats.pdf" target="_blank" rel="noopener">
+            <span class="cv-tag">PDF</span>
+            <strong>One page</strong>
+            <span class="cv-meta">83 ATS · ↓</span>
+          </a>
+          <a href="../../assets/madhav%202page%2081ats.pdf" target="_blank" rel="noopener">
+            <span class="cv-tag">PDF</span>
+            <strong>Two page</strong>
+            <span class="cv-meta">81 ATS · ↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="dock" role="toolbar" aria-label="Dock">
+    <button class="dock-app" data-open="win-about" aria-label="About Me" title="About Me">
+      <span class="dock-glyph g-about" aria-hidden="true">A</span><i class="run" aria-hidden="true"></i>
+    </button>
+    <button class="dock-app" data-open="win-writing" aria-label="Writing" title="Writing">
+      <span class="dock-glyph g-writing" aria-hidden="true">W</span><i class="run" aria-hidden="true"></i>
+    </button>
+    <button class="dock-app" data-open="win-focus" aria-label="Focus" title="Focus">
+      <span class="dock-glyph g-focus" aria-hidden="true">F</span><i class="run" aria-hidden="true"></i>
+    </button>
+    <button class="dock-app" data-open="win-contact" aria-label="Contact" title="Contact">
+      <span class="dock-glyph g-contact" aria-hidden="true">@</span><i class="run" aria-hidden="true"></i>
+    </button>
+    <button class="dock-app" data-open="win-cv" aria-label="Résumé" title="Résumé">
+      <span class="dock-glyph g-cv" aria-hidden="true">↓</span><i class="run" aria-hidden="true"></i>
+    </button>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <a class="dock-app dock-link" href="mailto:madhav.mknc@gmail.com" aria-label="Email Madhav" title="Email">
+      <span class="dock-glyph g-mail" aria-hidden="true">✉</span>
+    </a>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<link rel="stylesheet" href="../switcher.css" />
+<script src="../switcher.js" defer></script>
+</body>
+</html>
